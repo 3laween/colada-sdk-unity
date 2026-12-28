@@ -1,0 +1,21 @@
+{
+  "name": "io.coladaapp.unity",
+  "version": "0.1.0",
+  "displayName": "Colada",
+  "description": "Mobile attribution for Unity games on Android and iOS.",
+  "unity": "6000.3",
+  "author": {
+    "name": "Colada"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "com.unity.modules.androidjni": "1.0.0"
+  },
+  "samples": [
+    {
+      "displayName": "Coin Shop",
+      "description": "Start Colada, log in and send a purchase.",
+      "path": "Samples~/CoinShop"
+    }
+  ]
+}

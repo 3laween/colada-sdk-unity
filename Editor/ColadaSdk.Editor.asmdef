@@ -1,0 +1,6 @@
+{
+    "name": "ColadaSdk.Editor",
+    "rootNamespace": "ColadaSdk.Editor",
+    "includePlatforms": ["Editor"],
+    "autoReferenced": false
+}

@@ -1,0 +1,2 @@
+-keep class io.coladaapp.sdk.unity.ColadaUnityBridge { public *; }
+-keep interface io.coladaapp.sdk.unity.ColadaUnityListener { *; }
