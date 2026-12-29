@@ -2,4 +2,4 @@
 
 ## 0.1.0
 
-- First version, for Android and iOS.
+- First beta version, for Android and iOS.

@@ -2,6 +2,8 @@
 
 Find out which ad brought each player to your game, and what they do next. Works on Android and iOS.
 
+> This is a beta version. Test your release build on real Android and iOS phones before you publish your game.
+
 ## What you need
 
 | | Minimum |
@@ -16,7 +18,11 @@ Newer Unity versions can need newer phones than this. You also need your **publi
 
 ## 1. Install
 
-In Unity, open **Window > Package Manager**, click **+**, choose **Install package from git URL** and enter the URL Colada gave you.
+In Unity, open **Window > Package Manager**, click **+**, choose **Install package from git URL** and enter:
+
+```
+https://github.com/3laween/colada-sdk-unity.git#v0.1.0
+```
 
 There is nothing to change in Gradle or Xcode.
 
