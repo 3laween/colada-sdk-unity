@@ -13,7 +13,7 @@ namespace ColadaSdk
     public static class Colada
     {
         /// <summary>Version of this Unity package.</summary>
-        public const string Version = "0.1.0";
+        public const string Version = "0.1.1";
 
         private static ColadaCore core;
 

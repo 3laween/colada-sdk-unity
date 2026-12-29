@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1
+
+- First stable version.
+
 ## 0.1.0
 
-- First beta version, for Android and iOS.
+- First version, for Android and iOS.
